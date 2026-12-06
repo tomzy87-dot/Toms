@@ -1,0 +1,30 @@
+{
+  "name": "toms-bud-pro",
+  "version": "1.2.0",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "windows": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.0",
+    "@capacitor/cli": "^7.0.0"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/android": "^7.0.0"
+  },
+  "build": {
+    "appId": "pl.tomsbud.pro",
+    "productName": "TOMS-BUD PRO",
+    "files": [
+      "main.cjs",
+      "preload.cjs",
+      "www/**/*"
+    ],
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
